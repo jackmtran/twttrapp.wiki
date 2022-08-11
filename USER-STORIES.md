@@ -66,5 +66,5 @@
 
 
 
-# 9. Photo feed
+# 9. Timeline
 * There should also be some type of `Home` button in the Navbar that takes me to my home page where I can view all the recent tweets in Twttr.
