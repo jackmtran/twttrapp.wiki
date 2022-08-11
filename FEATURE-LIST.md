@@ -10,11 +10,11 @@
 * Logged in users can edit their own comments on tweets.
 * Logged in users can delete their own comments on tweets.
 
-# 3. Likes
+# 3. Likes (Future)
 * Logged in users can like/unlike tweets.
 * Logged in users can see number of likes on tweets.
 
-# 4. Retweets
+# 4. Retweets (Future)
 * Logged in users can retweet/unretweet tweets.
 * Logged in users can see number of retweets on tweets.
 
