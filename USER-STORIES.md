@@ -47,7 +47,7 @@
 > **DELETE: As a logged in user I should be able to completely delete my comment on an tweet quickly and easily.**
 * There should be some type of `Delete` comment button attached to comments that I made and a confirmation of whether or not I actually  want to delete said comment.
 
-# 6. Likes
+# 7. Likes (Future)
 > **CREATE: As a logged in user I should be able to show that I like a tweet with some type of indicator like a like button.**
 * There should be some type of `Like` button associated with each created tweet that I can click on if I like a tweet.
 > **READ: As a logged in user I should be able to see how many likes a tweet has with some type of indicator like a like counter that goes up with every like.**
@@ -56,7 +56,7 @@
 * The `Like` button should have some kind of indication that tells me I have liked the tweet, and when I want to unlike the tweet for whatever reasons I may have I can click on the `Like` button again and there should be another indication that shows me that the tweet has been unliked.
 
 
-# 6. Retweets
+# 8. Retweets (Future)
 > **CREATE: As a logged in user I should be able to show that I retweeted a tweet with some type of indicator like a retweet button.**
 * There should be some type of `Retweet` button associated with each created tweet that I can click on.
 > **READ: As a logged in user I should be able to see how many retweets a tweet has with some type of indicator like a retweet counter that goes up with every retweet.**
